@@ -1,0 +1,11 @@
+# OS metadata
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Credentials and local environment files (never commit secrets)
+.env
+.env.*
+*.key
+*.pem
+secrets.*
